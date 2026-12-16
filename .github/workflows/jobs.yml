@@ -35,8 +35,5 @@ jobs:
       - name: validate js code
         run: node --check script.js
 
-      - name: Install HTMLHint
-        run: npm install --no-save htmlhint
-
       - name: validate html code
         run: npx hemlhint index.html
