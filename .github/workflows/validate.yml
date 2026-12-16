@@ -8,8 +8,11 @@ jobs:
       - name: get-repo-code
         uses: actions/checkout@v4
 
-      - name: validate-html-file
+      - name: validate html file
         uses: test -f index.html
 
-      - name: validate-js-file
+      - name: validate js file
         uses: test -f script.js
+
+      - name: validate js code
+        uses: node --check script.js
