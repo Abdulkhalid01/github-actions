@@ -1,7 +1,7 @@
 
 name: First Workflow
 
-on: workflow_dispatch
+on: push
 
 jobs:
   first-job:
@@ -11,5 +11,8 @@ jobs:
       - name: Hello Github Action
         run: echo "Hello this is first workflow in github action"
 
-      - name: Second Step
-        run: echo "Hello this is my second step in GitHub Actions"
+      - name: Bye Github Actions
+        run: echo "Bye GitHub Actions"
+
+      - name: fail job intentionally
+        run: exit 1  
